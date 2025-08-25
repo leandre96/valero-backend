@@ -1,0 +1,1221 @@
+[ [36m2023-12-25 05:09:30:930[39m ]  [35mGET / 404 139 - 3.478 ms[39m
+[35m[39m
+[ [36m2023-12-25 05:09:41:941[39m ]  [35mGET /api/articles 404 151 - 0.843 ms[39m
+[35m[39m
+[ [36m2023-12-25 05:09:45:945[39m ]  [35mGET /api/ 404 143 - 0.553 ms[39m
+[35m[39m
+[ [36m2023-12-25 05:09:48:948[39m ]  [35mGET /api/user 404 147 - 0.444 ms[39m
+[35m[39m
+[ [36m2023-12-25 05:09:53:953[39m ]  [35mGET /user 404 143 - 0.407 ms[39m
+[35m[39m
+[ [36m2023-12-25 05:10:30:1030[39m ]  [35mGET /status 200 33 - 1.796 ms[39m
+[35m[39m
+[ [36m2023-12-25 05:10:30:1030[39m ]  [35mGET /favicon.ico 404 150 - 0.279 ms[39m
+[35m[39m
+[ [36m2023-12-25 05:11:04:114[39m ]  [35mGET /user/login 404 149 - 0.365 ms[39m
+[35m[39m
+[ [36m2023-12-25 05:13:37:1337[39m ]  [35mGET /user/login 404 149 - 2.714 ms[39m
+[35m[39m
+[ [36m2023-12-25 05:13:41:1341[39m ]  [31mName : Error on finding user Error | Descriptiion : WHERE parameter "email" has invalid "undefined" value | Status Code : 500 | IsOperational : true[39m
+[ [36m2023-12-25 05:13:41:1341[39m ]  [35mPOST /user/login 500 129 - 10.091 ms[39m
+[35m[39m
+[ [36m2023-12-25 05:14:25:1425[39m ]  [31mName : Data Not found! | Descriptiion : Internal Server Error | Status Code : 500 | IsOperational : true[39m
+[ [36m2023-12-25 05:14:25:1425[39m ]  [35mPOST /user/login 500 81 - 245.563 ms[39m
+[35m[39m
+[ [36m2023-12-25 05:14:34:1434[39m ]  [31mName : client_id is not defined | Descriptiion : Internal Server Error | Status Code : 500 | IsOperational : true[39m
+[ [36m2023-12-25 05:14:34:1434[39m ]  [35mPOST /user/register 500 90 - 61.066 ms[39m
+[35m[39m
+[ [36m2023-12-25 05:14:34:1434[39m ]  [31mName : client_id is not defined | Descriptiion : Internal Server Error | Status Code : 500 | IsOperational : true[39m
+[ [36m2023-12-25 05:14:34:1434[39m ]  [35mPOST /user/register 500 90 - 59.646 ms[39m
+[35m[39m
+[ [36m2023-12-25 05:15:06:156[39m ]  [31mName : client_id is not defined | Descriptiion : Internal Server Error | Status Code : 500 | IsOperational : true[39m
+[ [36m2023-12-25 05:15:06:156[39m ]  [35mPOST /user/register 500 90 - 59.878 ms[39m
+[35m[39m
+[ [36m2023-12-25 05:16:02:162[39m ]  [31mName : Error on creating customer SequelizeValidationError | Descriptiion : notNull Violation | Status Code : 500 | IsOperational : true[39m
+[ [36m2023-12-25 05:16:02:162[39m ]  [35mPOST /user/register 500 113 - 82.535 ms[39m
+[35m[39m
+[ [36m2023-12-25 05:17:12:1712[39m ]  [31mName : Error on creating customer SequelizeValidationError | Descriptiion : notNull Violation | Status Code : 500 | IsOperational : true[39m
+[ [36m2023-12-25 05:17:12:1712[39m ]  [35mPOST /user/register 500 113 - 78.045 ms[39m
+[35m[39m
+[ [36m2023-12-25 05:18:16:1816[39m ]  [31mName : Error on creating customer SequelizeValidationError | Descriptiion : notNull Violation | Status Code : 500 | IsOperational : true[39m
+[ [36m2023-12-25 05:18:16:1816[39m ]  [35mPOST /user/register 500 113 - 83.088 ms[39m
+[35m[39m
+[ [36m2023-12-25 05:18:52:1852[39m ]  [31mName : Error on creating customer SequelizeDatabaseError | Descriptiion : invalid input syntax for type uuid | Status Code : 500 | IsOperational : true[39m
+[ [36m2023-12-25 05:18:52:1852[39m ]  [35mPOST /user/register 500 128 - 351.697 ms[39m
+[35m[39m
+[ [36m2023-12-25 05:21:10:2110[39m ]  [31mName : Error on creating customer SequelizeDatabaseError | Descriptiion : invalid input syntax for type integer | Status Code : 500 | IsOperational : true[39m
+[ [36m2023-12-25 05:21:10:2110[39m ]  [35mPOST /user/register 500 131 - 352.707 ms[39m
+[35m[39m
+[ [36m2023-12-25 05:22:15:2215[39m ]  [35mPOST /user/register 200 327 - 366.410 ms[39m
+[35m[39m
+[ [36m2023-12-25 05:23:12:2312[39m ]  [31mName : Error on creating customer SequelizeValidationError | Descriptiion : notNull Violation | Status Code : 500 | IsOperational : true[39m
+[ [36m2023-12-25 05:23:12:2312[39m ]  [35mPOST /user/register 500 113 - 63.060 ms[39m
+[35m[39m
+[ [36m2023-12-25 05:23:27:2327[39m ]  [35mPOST /user/login 200 278 - 182.235 ms[39m
+[35m[39m
+[ [36m2023-12-25 05:24:40:2440[39m ]  [35mPOST /user/login 200 327 - 292.767 ms[39m
+[35m[39m
+[ [36m2023-12-25 05:25:46:2546[39m ]  [31mName : UN_AUTHORISED | Descriptiion : No token found | Status Code : 403 | IsOperational : true[39m
+[ [36m2023-12-25 05:25:46:2546[39m ]  [35mGET /user/profile 403 72 - 5.837 ms[39m
+[35m[39m
+[ [36m2023-12-25 05:25:55:2555[39m ]  [35mGET /user/profile 200 334 - 84.519 ms[39m
+[35m[39m
+[ [36m2023-12-25 05:26:45:2645[39m ]  [35mGET /user/profile/1 404 153 - 1.155 ms[39m
+[35m[39m
+[ [36m2023-12-25 05:26:52:2652[39m ]  [35mGET /user/profile 200 334 - 91.568 ms[39m
+[35m[39m
+[ [36m2023-12-25 05:26:54:2654[39m ]  [35mGET /user/profile 200 334 - 2.698 ms[39m
+[35m[39m
+[ [36m2023-12-25 05:27:32:2732[39m ]  [35mPOST /user/register 200 333 - 218.789 ms[39m
+[35m[39m
+[ [36m2023-12-25 05:27:34:2734[39m ]  [35mGET /user/profile 200 334 - 4.325 ms[39m
+[35m[39m
+[ [36m2023-12-25 05:27:36:2736[39m ]  [35mGET /user/profile 200 334 - 2.295 ms[39m
+[35m[39m
+[ [36m2023-12-25 05:28:43:2843[39m ]  [35mGET /user/profile 200 334 - 91.560 ms[39m
+[35m[39m
+[ [36m2023-12-25 05:28:44:2844[39m ]  [35mGET /user/profile 200 334 - 3.518 ms[39m
+[35m[39m
+[ [36m2023-12-25 05:28:50:2850[39m ]  [35mGET /user/profile?user=2 200 334 - 2.768 ms[39m
+[35m[39m
+[ [36m2023-12-25 05:28:51:2851[39m ]  [35mGET /user/profile?user=2 200 334 - 3.075 ms[39m
+[35m[39m
+[ [36m2023-12-25 05:29:22:2922[39m ]  [35mGET /user/2 404 145 - 11.945 ms[39m
+[35m[39m
+[ [36m2023-12-25 05:29:30:2930[39m ]  [35mGET /user/profile 404 151 - 1.619 ms[39m
+[35m[39m
+[ [36m2023-12-25 05:29:36:2936[39m ]  [31mName : Cannot destructure property 'id' of 'req.id' as it is undefined. | Descriptiion : undefined | Status Code : undefined | IsOperational : undefined[39m
+[ [36m2023-12-25 05:29:54:2954[39m ]  [31mName : Cannot destructure property 'id' of 'req.id' as it is undefined. | Descriptiion : undefined | Status Code : undefined | IsOperational : undefined[39m
+[ [36m2023-12-25 05:31:05:315[39m ]  [35mGET /user/profile 200 338 - 223.764 ms[39m
+[35m[39m
+[ [36m2023-12-26 21:18:11:1811[39m ]  [35mGET / 404 139 - 4.113 ms[39m
+[35m[39m
+[ [36m2023-12-26 21:18:19:1819[39m ]  [35mGET /auth/register 404 152 - 0.787 ms[39m
+[35m[39m
+[ [36m2023-12-26 21:18:23:1823[39m ]  [35mPOST /auth/register 404 153 - 0.802 ms[39m
+[35m[39m
+[ [36m2023-12-26 21:18:30:1830[39m ]  [31mName : Unable to create Password Error | Descriptiion : data and salt arguments required | Status Code : 500 | IsOperational : true[39m
+[ [36m2023-12-26 21:18:30:1830[39m ]  [35mPOST /user/register 500 108 - 8.682 ms[39m
+[35m[39m
+[ [36m2023-12-26 21:22:09:229[39m ]  [35mPOST /user/register 200 343 - 301.477 ms[39m
+[35m[39m
+[ [36m2023-12-27 03:31:00:310[39m ]  [35mGET /procedure/getByClient 404 160 - 33.551 ms[39m
+[35m[39m
+[ [36m2023-12-27 03:31:05:315[39m ]  [35mPOST /procedure/getByClient 404 161 - 1.286 ms[39m
+[35m[39m
+[ [36m2023-12-27 03:33:42:3342[39m ]  [35mPOST /procedure/getByClient 200 66 - 1633.223 ms[39m
+[35m[39m
+[ [36m2023-12-27 03:39:02:392[39m ]  [31mName : Cannot destructure property 'data' of '(intermediate value)' as it is undefined. | Descriptiion : undefined | Status Code : undefined | IsOperational : undefined[39m
+[ [36m2023-12-27 03:40:23:4023[39m ]  [35mPOST /procedure/getByClient 200 16 - 2144.441 ms[39m
+[35m[39m
+[ [36m2023-12-27 03:42:08:428[39m ]  [31mName : Cannot destructure property 'data' of '(intermediate value)' as it is undefined. | Descriptiion : undefined | Status Code : undefined | IsOperational : undefined[39m
+[ [36m2023-12-27 03:44:24:4424[39m ]  [31mName : Cannot destructure property 'data' of '(intermediate value)' as it is undefined. | Descriptiion : undefined | Status Code : undefined | IsOperational : undefined[39m
+[ [36m2023-12-27 03:45:57:4557[39m ]  [31mName : Cannot destructure property 'data' of '(intermediate value)' as it is undefined. | Descriptiion : undefined | Status Code : undefined | IsOperational : undefined[39m
+[ [36m2023-12-27 03:47:07:477[39m ]  [35mPOST /procedure/getByClient 200 16 - 2317.117 ms[39m
+[35m[39m
+[ [36m2023-12-27 03:48:11:4811[39m ]  [35mPOST /procedure/getByClient 200 16 - 2429.790 ms[39m
+[35m[39m
+[ [36m2023-12-27 03:49:41:4941[39m ]  [35mPOST /procedure/getByClient 200 16 - 2261.397 ms[39m
+[35m[39m
+[ [36m2023-12-27 03:52:03:523[39m ]  [35mPOST /procedure/getByClient 200 16 - 2439.570 ms[39m
+[35m[39m
+[ [36m2023-12-27 03:53:57:5357[39m ]  [35mPOST /procedure/getByClient 200 16731 - 2417.235 ms[39m
+[35m[39m
+[ [36m2023-12-27 03:56:22:5622[39m ]  [35mPOST /procedure/getByClient 200 16731 - 2054.520 ms[39m
+[35m[39m
+[ [36m2023-12-27 03:57:03:573[39m ]  [35mPOST /procedure/getByClient 200 16637 - 2522.738 ms[39m
+[35m[39m
+[ [36m2024-02-18 01:28:38:2838[39m ]  [35mOPTIONS /user/login 204 0 - 1.253 ms[39m
+[35m[39m
+[ [36m2024-02-18 01:28:39:2839[39m ]  [31mName : Data Not found! | Descriptiion : Internal Server Error | Status Code : 500 | IsOperational : true[39m
+[ [36m2024-02-18 01:28:39:2839[39m ]  [35mPOST /user/login 500 81 - 399.321 ms[39m
+[35m[39m
+[ [36m2024-02-18 01:28:54:2854[39m ]  [35mOPTIONS /user/login 204 0 - 0.209 ms[39m
+[35m[39m
+[ [36m2024-02-18 01:28:54:2854[39m ]  [31mName : Data Not found! | Descriptiion : Internal Server Error | Status Code : 500 | IsOperational : true[39m
+[ [36m2024-02-18 01:28:54:2854[39m ]  [35mPOST /user/login 500 81 - 95.486 ms[39m
+[35m[39m
+[ [36m2024-02-18 01:29:04:294[39m ]  [35mOPTIONS /user/login 204 0 - 0.109 ms[39m
+[35m[39m
+[ [36m2024-02-18 01:29:04:294[39m ]  [35mPOST /user/login 200 327 - 63.720 ms[39m
+[35m[39m
+[ [36m2024-02-18 01:29:20:2920[39m ]  [35mOPTIONS /user/login 204 0 - 0.115 ms[39m
+[35m[39m
+[ [36m2024-02-18 01:29:20:2920[39m ]  [35mPOST /user/login 200 327 - 155.877 ms[39m
+[35m[39m
+[ [36m2024-02-18 01:31:44:3144[39m ]  [35mOPTIONS /user/login 204 0 - 0.134 ms[39m
+[35m[39m
+[ [36m2024-02-18 01:31:44:3144[39m ]  [35mPOST /user/login 200 343 - 139.871 ms[39m
+[35m[39m
+[ [36m2024-02-18 01:32:08:328[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 0.124 ms[39m
+[35m[39m
+[ [36m2024-02-18 01:32:46:3246[39m ]  [35mPOST /procedure/getByClient 200 212648 - 37511.382 ms[39m
+[35m[39m
+[ [36m2024-02-18 01:33:10:3310[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 0.161 ms[39m
+[35m[39m
+[ [36m2024-02-18 01:33:13:3313[39m ]  [35mPOST /procedure/getByClient 200 212648 - 2578.629 ms[39m
+[35m[39m
+[ [36m2024-02-18 01:33:38:3338[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 2.379 ms[39m
+[35m[39m
+[ [36m2024-02-18 01:33:40:3340[39m ]  [35mPOST /procedure/getByClient 200 37 - 1659.440 ms[39m
+[35m[39m
+[ [36m2024-02-18 01:33:57:3357[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.805 ms[39m
+[35m[39m
+[ [36m2024-02-18 01:33:58:3358[39m ]  [35mPOST /procedure/getByClient 200 37 - 1557.223 ms[39m
+[35m[39m
+[ [36m2024-02-18 01:34:16:3416[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.361 ms[39m
+[35m[39m
+[ [36m2024-02-18 01:34:57:3457[39m ]  [35mPOST /procedure/getByClient 200 268495 - 41766.249 ms[39m
+[35m[39m
+[ [36m2024-02-18 02:04:45:445[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.380 ms[39m
+[35m[39m
+[ [36m2024-02-18 02:04:47:447[39m ]  [35mPOST /procedure/getByClient 200 16 - 2369.355 ms[39m
+[35m[39m
+[ [36m2024-02-18 02:05:04:54[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.983 ms[39m
+[35m[39m
+[ [36m2024-02-18 02:05:06:56[39m ]  [35mPOST /procedure/getByClient 200 16 - 2167.684 ms[39m
+[35m[39m
+[ [36m2024-02-18 02:07:15:715[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.957 ms[39m
+[35m[39m
+[ [36m2024-02-18 02:07:38:738[39m ]  [35mPOST /procedure/getByClient 200 234785 - 22610.062 ms[39m
+[35m[39m
+[ [36m2024-02-18 18:09:52:952[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.868 ms[39m
+[35m[39m
+[ [36m2024-02-18 18:09:55:955[39m ]  [35mPOST /procedure/getByClient 200 16 - 2778.344 ms[39m
+[35m[39m
+[ [36m2024-02-18 18:12:43:1243[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.310 ms[39m
+[35m[39m
+[ [36m2024-02-18 18:12:46:1246[39m ]  [35mPOST /procedure/getByClient 200 16 - 2976.079 ms[39m
+[35m[39m
+[ [36m2024-02-18 18:14:29:1429[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 2.666 ms[39m
+[35m[39m
+[ [36m2024-02-18 18:14:48:1448[39m ]  [35mPOST /procedure/getByClient 200 234785 - 18614.383 ms[39m
+[35m[39m
+[ [36m2024-02-19 08:28:15:2815[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 3.853 ms[39m
+[35m[39m
+[ [36m2024-02-19 08:28:30:2830[39m ]  [35mPOST /procedure/getByClient 200 234785 - 14949.780 ms[39m
+[35m[39m
+[ [36m2024-02-19 08:28:34:2834[39m ]  [35mPOST /procedure/getByClient 200 234785 - 14138.901 ms[39m
+[35m[39m
+[ [36m2024-02-19 08:48:08:488[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 0.405 ms[39m
+[35m[39m
+[ [36m2024-02-19 08:48:12:4812[39m ]  [35mPOST /procedure/getByClient 200 234785 - 4113.146 ms[39m
+[35m[39m
+[ [36m2024-02-19 08:48:38:4838[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 0.105 ms[39m
+[35m[39m
+[ [36m2024-02-19 08:48:42:4842[39m ]  [35mPOST /procedure/getByClient 200 234785 - 3700.357 ms[39m
+[35m[39m
+[ [36m2024-02-19 08:49:12:4912[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 0.114 ms[39m
+[35m[39m
+[ [36m2024-02-19 08:49:16:4916[39m ]  [35mPOST /procedure/getByClient 200 234785 - 3984.994 ms[39m
+[35m[39m
+[ [36m2024-03-01 00:47:33:4733[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 2.055 ms[39m
+[35m[39m
+[ [36m2024-03-01 00:47:59:4759[39m ]  [35mPOST /procedure/getByClient 200 247797 - 26928.563 ms[39m
+[35m[39m
+[ [36m2024-03-01 00:51:58:5158[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 0.214 ms[39m
+[35m[39m
+[ [36m2024-03-01 00:52:02:522[39m ]  [35mPOST /procedure/getByClient 200 247797 - 3850.279 ms[39m
+[35m[39m
+[ [36m2024-03-01 00:52:15:5215[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 0.140 ms[39m
+[35m[39m
+[ [36m2024-03-01 00:52:18:5218[39m ]  [35mPOST /procedure/getByClient 200 247797 - 3578.957 ms[39m
+[35m[39m
+[ [36m2024-03-01 00:53:28:5328[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.335 ms[39m
+[35m[39m
+[ [36m2024-03-01 00:53:29:5329[39m ]  [35mPOST /procedure/getByClient 200 37 - 1525.495 ms[39m
+[35m[39m
+[ [36m2024-03-01 00:53:46:5346[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.780 ms[39m
+[35m[39m
+[ [36m2024-03-01 00:53:48:5348[39m ]  [35mPOST /procedure/getByClient 200 16 - 2053.235 ms[39m
+[35m[39m
+[ [36m2024-03-01 00:56:11:5611[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.335 ms[39m
+[35m[39m
+[ [36m2024-03-01 00:56:13:5613[39m ]  [35mPOST /procedure/getByClient 200 16 - 2187.512 ms[39m
+[35m[39m
+[ [36m2024-03-01 00:58:48:5848[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.451 ms[39m
+[35m[39m
+[ [36m2024-03-01 00:58:49:5849[39m ]  [35mPOST /procedure/getByClient 200 37 - 371.134 ms[39m
+[35m[39m
+[ [36m2024-03-01 00:59:31:5931[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 2.431 ms[39m
+[35m[39m
+[ [36m2024-03-01 00:59:42:5942[39m ]  [35mPOST /procedure/getByClient 200 277647 - 11551.386 ms[39m
+[35m[39m
+[ [36m2024-03-01 01:00:16:016[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.450 ms[39m
+[35m[39m
+[ [36m2024-03-01 01:00:30:030[39m ]  [35mPOST /procedure/getByClient 200 315077 - 13884.511 ms[39m
+[35m[39m
+[ [36m2024-03-01 01:03:25:325[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 0.327 ms[39m
+[35m[39m
+[ [36m2024-03-01 01:03:28:328[39m ]  [35mPOST /procedure/getByClient 200 315077 - 3081.107 ms[39m
+[35m[39m
+[ [36m2024-03-01 01:04:45:445[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 0.110 ms[39m
+[35m[39m
+[ [36m2024-03-01 01:04:49:449[39m ]  [35mPOST /procedure/getByClient 200 315077 - 3330.610 ms[39m
+[35m[39m
+[ [36m2024-03-01 01:07:11:711[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 0.172 ms[39m
+[35m[39m
+[ [36m2024-03-01 01:07:14:714[39m ]  [35mPOST /procedure/getByClient 200 315077 - 3082.538 ms[39m
+[35m[39m
+[ [36m2024-03-01 01:07:49:749[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 0.095 ms[39m
+[35m[39m
+[ [36m2024-03-01 01:07:52:752[39m ]  [35mPOST /procedure/getByClient 200 315077 - 3415.373 ms[39m
+[35m[39m
+[ [36m2024-03-01 01:08:07:87[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 0.176 ms[39m
+[35m[39m
+[ [36m2024-03-01 01:08:10:810[39m ]  [35mPOST /procedure/getByClient 200 315077 - 3149.024 ms[39m
+[35m[39m
+[ [36m2024-03-01 01:10:33:1033[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 0.113 ms[39m
+[35m[39m
+[ [36m2024-03-01 01:10:36:1036[39m ]  [35mPOST /procedure/getByClient 200 315077 - 3149.166 ms[39m
+[35m[39m
+[ [36m2024-03-01 01:12:23:1223[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 0.119 ms[39m
+[35m[39m
+[ [36m2024-03-01 01:12:27:1227[39m ]  [35mPOST /procedure/getByClient 200 315077 - 3289.040 ms[39m
+[35m[39m
+[ [36m2024-03-01 01:13:33:1333[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 0.108 ms[39m
+[35m[39m
+[ [36m2024-03-01 01:13:37:1337[39m ]  [35mPOST /procedure/getByClient 200 315077 - 3203.002 ms[39m
+[35m[39m
+[ [36m2024-03-01 01:14:18:1418[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 0.370 ms[39m
+[35m[39m
+[ [36m2024-03-01 01:14:23:1423[39m ]  [35mPOST /procedure/getByClient 200 315077 - 5109.462 ms[39m
+[35m[39m
+[ [36m2024-03-01 08:23:05:235[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 3.340 ms[39m
+[35m[39m
+[ [36m2024-03-01 08:23:09:239[39m ]  [35mPOST /procedure/getByClient 200 11266 - 4645.556 ms[39m
+[35m[39m
+[ [36m2024-03-01 08:35:06:356[39m ]  [35mOPTIONS /user/login 204 0 - 0.694 ms[39m
+[35m[39m
+[ [36m2024-03-01 08:35:07:357[39m ]  [31mName : Data Not found! | Descriptiion : Internal Server Error | Status Code : 500 | IsOperational : true[39m
+[ [36m2024-03-01 08:35:07:357[39m ]  [35mPOST /user/login 500 81 - 492.792 ms[39m
+[35m[39m
+[ [36m2024-03-01 08:35:08:358[39m ]  [31mName : Data Not found! | Descriptiion : Internal Server Error | Status Code : 500 | IsOperational : true[39m
+[ [36m2024-03-01 08:35:08:358[39m ]  [35mPOST /user/login 500 81 - 10.078 ms[39m
+[35m[39m
+[ [36m2024-03-01 08:35:19:3519[39m ]  [35mOPTIONS /user/login 204 0 - 0.251 ms[39m
+[35m[39m
+[ [36m2024-03-01 08:35:19:3519[39m ]  [31mName : Data Not found! | Descriptiion : Internal Server Error | Status Code : 500 | IsOperational : true[39m
+[ [36m2024-03-01 08:35:19:3519[39m ]  [35mPOST /user/login 500 81 - 109.664 ms[39m
+[35m[39m
+[ [36m2024-03-01 08:35:29:3529[39m ]  [35mOPTIONS /user/login 204 0 - 0.375 ms[39m
+[35m[39m
+[ [36m2024-03-01 08:35:29:3529[39m ]  [35mPOST /user/login 200 343 - 225.497 ms[39m
+[35m[39m
+[ [36m2024-03-01 08:35:29:3529[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 0.285 ms[39m
+[35m[39m
+[ [36m2024-03-01 08:35:31:3531[39m ]  [35mPOST /procedure/getByClient 200 11266 - 1388.125 ms[39m
+[35m[39m
+[ [36m2024-03-01 08:41:08:418[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.740 ms[39m
+[35m[39m
+[ [36m2024-03-01 08:41:09:419[39m ]  [35mPOST /procedure/getByClient 200 11266 - 1465.541 ms[39m
+[35m[39m
+[ [36m2024-03-01 08:49:58:4958[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 2.749 ms[39m
+[35m[39m
+[ [36m2024-03-01 08:50:01:501[39m ]  [35mPOST /procedure/getByClient 200 37 - 2778.085 ms[39m
+[35m[39m
+[ [36m2024-03-01 08:50:17:5017[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.280 ms[39m
+[35m[39m
+[ [36m2024-03-01 08:50:20:5020[39m ]  [35mPOST /procedure/getByClient 200 37 - 3070.382 ms[39m
+[35m[39m
+[ [36m2024-03-01 08:50:37:5037[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.404 ms[39m
+[35m[39m
+[ [36m2024-03-01 08:50:40:5040[39m ]  [35mPOST /procedure/getByClient 200 11266 - 2903.595 ms[39m
+[35m[39m
+[ [36m2024-03-01 08:51:30:5130[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 4.686 ms[39m
+[35m[39m
+[ [36m2024-03-01 08:51:33:5133[39m ]  [35mPOST /procedure/getByClient 200 11266 - 2984.274 ms[39m
+[35m[39m
+[ [36m2024-03-01 08:56:31:5631[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 4.295 ms[39m
+[35m[39m
+[ [36m2024-03-01 08:56:34:5634[39m ]  [35mPOST /procedure/getByClient 200 37 - 3109.861 ms[39m
+[35m[39m
+[ [36m2024-03-01 08:57:04:574[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 2.596 ms[39m
+[35m[39m
+[ [36m2024-03-01 08:57:07:577[39m ]  [35mPOST /procedure/getByClient 200 37 - 2979.563 ms[39m
+[35m[39m
+[ [36m2024-03-01 08:57:18:5718[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.754 ms[39m
+[35m[39m
+[ [36m2024-03-01 08:57:22:5722[39m ]  [35mPOST /procedure/getByClient 200 11446 - 3820.322 ms[39m
+[35m[39m
+[ [36m2024-03-01 09:01:08:18[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 0.323 ms[39m
+[35m[39m
+[ [36m2024-03-01 09:01:09:19[39m ]  [35mPOST /procedure/getByClient 200 11446 - 1377.302 ms[39m
+[35m[39m
+[ [36m2024-03-01 09:02:50:250[39m ]  [35mOPTIONS /user/login 204 0 - 0.140 ms[39m
+[35m[39m
+[ [36m2024-03-01 09:02:51:251[39m ]  [35mPOST /user/login 200 346 - 271.098 ms[39m
+[35m[39m
+[ [36m2024-03-01 09:02:51:251[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 0.184 ms[39m
+[35m[39m
+[ [36m2024-03-01 09:03:13:313[39m ]  [35mPOST /procedure/getByClient 200 324085 - 22447.903 ms[39m
+[35m[39m
+[ [36m2024-03-01 09:03:32:332[39m ]  [35mOPTIONS /user/login 204 0 - 0.224 ms[39m
+[35m[39m
+[ [36m2024-03-01 09:03:32:332[39m ]  [35mPOST /user/login 200 343 - 267.609 ms[39m
+[35m[39m
+[ [36m2024-03-01 09:03:32:332[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 0.410 ms[39m
+[35m[39m
+[ [36m2024-03-01 09:03:34:334[39m ]  [35mPOST /procedure/getByClient 200 11446 - 1381.421 ms[39m
+[35m[39m
+[ [36m2024-03-01 09:05:14:514[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 5.389 ms[39m
+[35m[39m
+[ [36m2024-03-01 09:05:17:517[39m ]  [35mPOST /procedure/getByClient 200 11446 - 3162.991 ms[39m
+[35m[39m
+[ [36m2024-03-01 09:05:40:540[39m ]  [35mOPTIONS /user/login 204 0 - 0.895 ms[39m
+[35m[39m
+[ [36m2024-03-01 09:05:41:541[39m ]  [35mPOST /user/login 200 346 - 412.798 ms[39m
+[35m[39m
+[ [36m2024-03-01 09:05:41:541[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 0.250 ms[39m
+[35m[39m
+[ [36m2024-03-01 09:05:48:548[39m ]  [35mPOST /procedure/getByClient 200 324085 - 7006.014 ms[39m
+[35m[39m
+[ [36m2024-03-18 00:32:36:3236[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 18.105 ms[39m
+[35m[39m
+[ [36m2024-03-18 00:33:07:337[39m ]  [35mPOST /procedure/getByClient 200 264214 - 30317.824 ms[39m
+[35m[39m
+[ [36m2024-03-18 00:34:47:3447[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.581 ms[39m
+[35m[39m
+[ [36m2024-03-18 00:34:54:3454[39m ]  [35mPOST /procedure/getByClient 200 120010 - 6314.345 ms[39m
+[35m[39m
+[ [36m2024-03-18 00:40:42:4042[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 3.109 ms[39m
+[35m[39m
+[ [36m2024-03-18 00:40:46:4046[39m ]  [35mPOST /procedure/getByClient 200 120010 - 3429.323 ms[39m
+[35m[39m
+[ [36m2024-03-18 00:42:20:4220[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 2.078 ms[39m
+[35m[39m
+[ [36m2024-03-18 00:42:23:4223[39m ]  [35mPOST /procedure/getByClient 200 120010 - 3294.222 ms[39m
+[35m[39m
+[ [36m2024-03-18 00:42:49:4249[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 2.314 ms[39m
+[35m[39m
+[ [36m2024-03-18 00:42:53:4253[39m ]  [35mPOST /procedure/getByClient 200 120010 - 4434.212 ms[39m
+[35m[39m
+[ [36m2024-03-18 00:43:10:4310[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 0.517 ms[39m
+[35m[39m
+[ [36m2024-03-18 00:43:12:4312[39m ]  [35mPOST /procedure/getByClient 200 120010 - 2523.506 ms[39m
+[35m[39m
+[ [36m2024-03-18 00:45:21:4521[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 3.157 ms[39m
+[35m[39m
+[ [36m2024-03-18 00:45:24:4524[39m ]  [35mPOST /procedure/getByClient 200 120010 - 2852.598 ms[39m
+[35m[39m
+[ [36m2024-03-18 00:45:44:4544[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 4.653 ms[39m
+[35m[39m
+[ [36m2024-03-18 00:45:47:4547[39m ]  [35mPOST /procedure/getByClient 200 120010 - 2990.117 ms[39m
+[35m[39m
+[ [36m2024-03-18 00:50:32:5032[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 3.745 ms[39m
+[35m[39m
+[ [36m2024-03-18 00:50:34:5034[39m ]  [35mPOST /procedure/getByClient 200 120010 - 2894.717 ms[39m
+[35m[39m
+[ [36m2024-03-21 22:48:21:4821[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 23.366 ms[39m
+[35m[39m
+[ [36m2024-03-21 22:48:26:4826[39m ]  [35mPOST /procedure/getByClient 200 289170 - 4748.102 ms[39m
+[35m[39m
+[ [36m2024-03-21 22:50:16:5016[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 0.404 ms[39m
+[35m[39m
+[ [36m2024-03-21 22:50:18:5018[39m ]  [35mPOST /procedure/getByClient 200 289170 - 2043.419 ms[39m
+[35m[39m
+[ [36m2024-03-21 22:59:10:5910[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.552 ms[39m
+[35m[39m
+[ [36m2024-03-21 22:59:10:5910[39m ]  [35mPOST /procedure/getByClient 200 37 - 25.137 ms[39m
+[35m[39m
+[ [36m2024-03-21 22:59:40:5940[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 0.433 ms[39m
+[35m[39m
+[ [36m2024-03-21 22:59:40:5940[39m ]  [35mPOST /procedure/getByClient 200 37 - 2.238 ms[39m
+[35m[39m
+[ [36m2024-03-21 22:59:54:5954[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 3.424 ms[39m
+[35m[39m
+[ [36m2024-03-21 22:59:54:5954[39m ]  [35mPOST /procedure/getByClient 200 37 - 17.532 ms[39m
+[35m[39m
+[ [36m2024-03-21 23:00:28:028[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.361 ms[39m
+[35m[39m
+[ [36m2024-03-21 23:00:28:028[39m ]  [35mPOST /procedure/getByClient 200 37 - 17.365 ms[39m
+[35m[39m
+[ [36m2024-03-21 23:01:06:16[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.291 ms[39m
+[35m[39m
+[ [36m2024-03-21 23:01:06:16[39m ]  [35mPOST /procedure/getByClient 200 37 - 16.020 ms[39m
+[35m[39m
+[ [36m2024-03-21 23:01:40:140[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.342 ms[39m
+[35m[39m
+[ [36m2024-03-21 23:01:40:140[39m ]  [35mPOST /procedure/getByClient 200 37 - 14.198 ms[39m
+[35m[39m
+[ [36m2024-03-21 23:02:16:216[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 2.835 ms[39m
+[35m[39m
+[ [36m2024-03-21 23:02:16:216[39m ]  [35mPOST /procedure/getByClient 200 37 - 20.340 ms[39m
+[35m[39m
+[ [36m2024-03-21 23:02:36:236[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.248 ms[39m
+[35m[39m
+[ [36m2024-03-21 23:02:36:236[39m ]  [35mPOST /procedure/getByClient 200 37 - 18.628 ms[39m
+[35m[39m
+[ [36m2024-03-21 23:04:44:444[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.249 ms[39m
+[35m[39m
+[ [36m2024-03-21 23:04:44:444[39m ]  [35mPOST /procedure/getByClient 200 37 - 19.274 ms[39m
+[35m[39m
+[ [36m2024-03-21 23:05:41:541[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 2.176 ms[39m
+[35m[39m
+[ [36m2024-03-21 23:05:42:542[39m ]  [35mPOST /procedure/getByClient 200 37 - 1486.260 ms[39m
+[35m[39m
+[ [36m2024-03-21 23:10:00:100[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.295 ms[39m
+[35m[39m
+[ [36m2024-03-21 23:10:10:1010[39m ]  [35mPOST /procedure/getByClient 200 449245 - 9240.051 ms[39m
+[35m[39m
+[ [36m2024-03-21 23:13:50:1350[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 4.210 ms[39m
+[35m[39m
+[ [36m2024-03-21 23:13:54:1354[39m ]  [35mPOST /procedure/getByClient 200 449245 - 4351.411 ms[39m
+[35m[39m
+[ [36m2024-03-22 00:52:30:5230[39m ]  [35mGET / 404 139 - 2.911 ms[39m
+[35m[39m
+[ [36m2024-03-22 00:52:42:5242[39m ]  [35mGET /procedures/getAll 404 156 - 0.818 ms[39m
+[35m[39m
+[ [36m2024-03-22 00:52:50:5250[39m ]  [31mName : service.getProceduresDb is not a function | Descriptiion : undefined | Status Code : undefined | IsOperational : undefined[39m
+[ [36m2024-03-22 01:04:37:437[39m ]  [35mGET /procedure/getAll 200 37 - 709.953 ms[39m
+[35m[39m
+[ [36m2024-03-22 01:06:09:69[39m ]  [35mGET /procedure/getAll 200 37 - 212.729 ms[39m
+[35m[39m
+[ [36m2024-03-22 01:08:49:849[39m ]  [35mGET /procedure/getAll 200 35 - 214.039 ms[39m
+[35m[39m
+[ [36m2024-03-22 01:49:12:4912[39m ]  [35mGET /procedure/getAll 200 442 - 325.829 ms[39m
+[35m[39m
+[ [36m2024-03-22 01:51:04:514[39m ]  [35mGET /procedure/getAllByClientId 404 165 - 2.582 ms[39m
+[35m[39m
+[ [36m2024-03-22 01:51:24:5124[39m ]  [31mName : service.getProceduresByClientDb is not a function | Descriptiion : undefined | Status Code : undefined | IsOperational : undefined[39m
+[ [36m2024-03-22 01:52:41:5241[39m ]  [35mGET /procedure/getByIdDb 200 37 - 9.198 ms[39m
+[35m[39m
+[ [36m2024-03-22 01:53:16:5316[39m ]  [35mGET /procedure/getByIdDb?client_id=12345678 200 37 - 7.022 ms[39m
+[35m[39m
+[ [36m2024-03-22 01:53:47:5347[39m ]  [35mGET /procedure/getByIdDb?client_id=12345678 200 37 - 8.480 ms[39m
+[35m[39m
+[ [36m2024-03-22 01:54:16:5416[39m ]  [35mGET /procedure/getByIdDb?client_id=12345678 200 37 - 147.368 ms[39m
+[35m[39m
+[ [36m2024-03-22 01:54:46:5446[39m ]  [35mGET /procedure/getByIdDb?client_id=12345678 200 37 - 126.000 ms[39m
+[35m[39m
+[ [36m2024-03-22 01:56:34:5634[39m ]  [35mGET /procedure/getByIdDb?client_id=12345678 200 37 - 66.863 ms[39m
+[35m[39m
+[ [36m2024-03-22 01:57:01:571[39m ]  [35mGET /procedure/getByIdDb?client_id=12345678 200 35 - 353.461 ms[39m
+[35m[39m
+[ [36m2024-03-22 01:57:08:578[39m ]  [35mGET /procedure/getByIdDb?client_id=1234 200 35 - 119.419 ms[39m
+[35m[39m
+[ [36m2024-03-22 01:57:27:5727[39m ]  [35mGET /procedure/getByIdDb?client_id=12345678 200 35 - 201.419 ms[39m
+[35m[39m
+[ [36m2024-03-22 01:57:30:5730[39m ]  [35mGET /procedure/getByIdDb?client_id=12345678 200 35 - 121.853 ms[39m
+[35m[39m
+[ [36m2024-03-22 01:58:24:5824[39m ]  [35mGET /procedure/getAll 200 442 - 70.219 ms[39m
+[35m[39m
+[ [36m2024-03-22 01:58:48:5848[39m ]  [35mGET /procedure/getByIdDb?client_id=1234678 200 442 - 239.561 ms[39m
+[35m[39m
+[ [36m2024-03-22 02:00:48:048[39m ]  [35mGET /procedure/getByIdDb?client_id=1234678 200 37 - 134.339 ms[39m
+[35m[39m
+[ [36m2024-03-22 02:04:04:44[39m ]  [35mGET /procedure/getByIdDb?client_id=1234678 200 37 - 132.331 ms[39m
+[35m[39m
+[ [36m2024-03-22 02:05:35:535[39m ]  [35mGET /procedure/getByIdDb?client_id=1234678 200 442 - 212.488 ms[39m
+[35m[39m
+[ [36m2024-03-22 02:06:54:654[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 2.427 ms[39m
+[35m[39m
+[ [36m2024-03-22 02:06:57:657[39m ]  [35mPOST /procedure/getByClient 200 37 - 2670.811 ms[39m
+[35m[39m
+[ [36m2024-03-22 02:10:57:1057[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 3.579 ms[39m
+[35m[39m
+[ [36m2024-03-22 02:11:04:114[39m ]  [35mPOST /procedure/getByClient 200 1668584 - 6350.750 ms[39m
+[35m[39m
+[ [36m2024-03-22 02:19:17:1917[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 2.394 ms[39m
+[35m[39m
+[ [36m2024-03-22 02:19:45:1945[39m ]  [35mPOST /procedure/getByClient 200 449245 - 28636.177 ms[39m
+[35m[39m
+[ [36m2024-03-22 08:42:06:426[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 0.834 ms[39m
+[35m[39m
+[ [36m2024-03-22 08:42:32:4232[39m ]  [35mPOST /procedure/getByClient 200 449436 - 25383.299 ms[39m
+[35m[39m
+[ [36m2024-03-22 08:47:43:4743[39m ]  [35mOPTIONS /user/login 204 0 - 0.404 ms[39m
+[35m[39m
+[ [36m2024-03-22 08:47:44:4744[39m ]  [35mPOST /user/login 200 346 - 557.367 ms[39m
+[35m[39m
+[ [36m2024-03-22 08:47:44:4744[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 0.381 ms[39m
+[35m[39m
+[ [36m2024-03-22 08:47:53:4753[39m ]  [35mOPTIONS /user/login 204 0 - 0.273 ms[39m
+[35m[39m
+[ [36m2024-03-22 08:47:53:4753[39m ]  [35mPOST /user/login 200 343 - 198.260 ms[39m
+[35m[39m
+[ [36m2024-03-22 08:47:53:4753[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 0.201 ms[39m
+[35m[39m
+[ [36m2024-03-22 08:47:57:4757[39m ]  [35mPOST /procedure/getByClient 200 19173 - 3651.052 ms[39m
+[35m[39m
+[ [36m2024-03-22 08:48:02:482[39m ]  [35mPOST /procedure/getByClient 200 449436 - 18633.865 ms[39m
+[35m[39m
+[ [36m2024-03-22 08:48:53:4853[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 0.390 ms[39m
+[35m[39m
+[ [36m2024-03-22 08:48:57:4857[39m ]  [35mPOST /procedure/getByClient 200 19173 - 3688.015 ms[39m
+[35m[39m
+[ [36m2024-03-22 10:21:38:2138[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.174 ms[39m
+[35m[39m
+[ [36m2024-03-22 10:21:41:2141[39m ]  [35mPOST /procedure/getByClient 200 19353 - 3719.130 ms[39m
+[35m[39m
+[ [36m2024-03-22 10:22:45:2245[39m ]  [35mOPTIONS /user/login 204 0 - 0.335 ms[39m
+[35m[39m
+[ [36m2024-03-22 10:22:45:2245[39m ]  [35mPOST /user/login 200 346 - 312.070 ms[39m
+[35m[39m
+[ [36m2024-03-22 10:22:45:2245[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 0.151 ms[39m
+[35m[39m
+[ [36m2024-03-22 10:22:56:2256[39m ]  [35mPOST /procedure/getByClient 200 449436 - 10655.429 ms[39m
+[35m[39m
+[ [36m2024-03-24 00:54:21:5421[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.742 ms[39m
+[35m[39m
+[ [36m2024-03-24 00:54:30:5430[39m ]  [35mPOST /procedure/getByClient 200 399386 - 9185.317 ms[39m
+[35m[39m
+[ [36m2024-03-26 23:05:41:541[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.331 ms[39m
+[35m[39m
+[ [36m2024-03-26 23:05:47:547[39m ]  [35mPOST /procedure/getByClient 200 139750 - 5889.893 ms[39m
+[35m[39m
+[ [36m2024-03-26 23:43:55:4355[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 0.314 ms[39m
+[35m[39m
+[ [36m2024-03-26 23:44:00:440[39m ]  [35mPOST /procedure/getByClient 200 139749 - 5114.935 ms[39m
+[35m[39m
+[ [36m2024-03-26 23:45:55:4555[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 0.114 ms[39m
+[35m[39m
+[ [36m2024-03-26 23:45:57:4557[39m ]  [35mPOST /procedure/getByClient 200 139749 - 2379.785 ms[39m
+[35m[39m
+[ [36m2024-03-26 23:46:46:4646[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 0.350 ms[39m
+[35m[39m
+[ [36m2024-03-26 23:46:48:4648[39m ]  [35mPOST /procedure/getByClient 200 139749 - 2077.845 ms[39m
+[35m[39m
+[ [36m2024-03-26 23:46:53:4653[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 0.133 ms[39m
+[35m[39m
+[ [36m2024-03-26 23:46:55:4655[39m ]  [35mPOST /procedure/getByClient 200 139749 - 2049.954 ms[39m
+[35m[39m
+[ [36m2024-03-31 03:37:02:372[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.234 ms[39m
+[35m[39m
+[ [36m2024-03-31 03:37:02:372[39m ]  [35mPOST /procedure/getByClient 200 37 - 14.696 ms[39m
+[35m[39m
+[ [36m2024-03-31 03:38:44:3844[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.863 ms[39m
+[35m[39m
+[ [36m2024-03-31 03:38:52:3852[39m ]  [35mPOST /procedure/getByClient 200 107568 - 7754.829 ms[39m
+[35m[39m
+[ [36m2024-03-31 03:42:51:4251[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 0.199 ms[39m
+[35m[39m
+[ [36m2024-03-31 03:42:52:4252[39m ]  [35mPOST /procedure/getByClient 200 107568 - 1556.855 ms[39m
+[35m[39m
+[ [36m2024-03-31 03:51:39:5139[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.331 ms[39m
+[35m[39m
+[ [36m2024-03-31 03:51:41:5141[39m ]  [35mPOST /procedure/getByClient 200 37 - 1813.661 ms[39m
+[35m[39m
+[ [36m2024-03-31 03:52:41:5241[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.667 ms[39m
+[35m[39m
+[ [36m2024-03-31 03:52:43:5243[39m ]  [35mPOST /procedure/getByClient 200 37 - 1857.229 ms[39m
+[35m[39m
+[ [36m2024-03-31 03:53:31:5331[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.297 ms[39m
+[35m[39m
+[ [36m2024-03-31 03:53:36:5336[39m ]  [35mPOST /procedure/getByClient 200 104179 - 4632.107 ms[39m
+[35m[39m
+[ [36m2024-04-02 22:26:06:266[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.183 ms[39m
+[35m[39m
+[ [36m2024-04-02 22:26:08:268[39m ]  [35mPOST /procedure/getByClient 200 37 - 2257.785 ms[39m
+[35m[39m
+[ [36m2024-04-02 22:27:28:2728[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 0.290 ms[39m
+[35m[39m
+[ [36m2024-04-02 22:27:28:2728[39m ]  [35mPOST /procedure/getByClient 200 37 - 807.357 ms[39m
+[35m[39m
+[ [36m2024-04-02 22:27:57:2757[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.396 ms[39m
+[35m[39m
+[ [36m2024-04-02 22:27:59:2759[39m ]  [35mPOST /procedure/getByClient 200 37 - 2097.900 ms[39m
+[35m[39m
+[ [36m2024-04-02 22:32:14:3214[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.315 ms[39m
+[35m[39m
+[ [36m2024-04-02 22:32:16:3216[39m ]  [35mPOST /procedure/getByClient 200 37 - 2125.930 ms[39m
+[35m[39m
+[ [36m2024-04-02 22:32:46:3246[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.535 ms[39m
+[35m[39m
+[ [36m2024-04-02 22:32:48:3248[39m ]  [35mPOST /procedure/getByClient 200 37 - 1896.678 ms[39m
+[35m[39m
+[ [36m2024-04-02 22:35:03:353[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.394 ms[39m
+[35m[39m
+[ [36m2024-04-02 22:35:10:3510[39m ]  [35mPOST /procedure/getByClient 200 129524 - 6724.860 ms[39m
+[35m[39m
+[ [36m2024-04-02 22:35:30:3530[39m ]  [35mOPTIONS /procedure/getByClient 204 0 - 1.376 ms[39m
+[35m[39m
+[ [36m2024-04-02 22:35:35:3535[39m ]  [35mPOST /procedure/getByClient 200 129524 - 4882.812 ms[39m
+[35m[39m
+[ [36m2024-04-04 02:01:45:145[39m ]  [31mName : Error | Descriptiion : Not Authorized TokenExpiredError | Status Code : 403 | IsOperational : true[39m
+[ [36m2024-04-04 02:01:45:145[39m ]  [35mGET /user/profile 403 82 - 26.778 ms[39m
+[35m[39m
+[ [36m2024-04-04 02:03:07:37[39m ]  [35mGET /procedure/getrByyIdDb?client_id=0990004196001 404 160 - 2.515 ms[39m
+[35m[39m
+[ [36m2024-04-04 02:03:30:330[39m ]  [35mGET /procedure/getrByyIdDb?client_id=0990004196001 404 160 - 3.762 ms[39m
+[35m[39m
+[ [36m2024-04-04 02:03:32:332[39m ]  [35mGET /procedure/getrByyIdDb?client_id=0990004196001 404 160 - 0.920 ms[39m
+[35m[39m
+[ [36m2024-04-04 02:03:42:342[39m ]  [35mGET /procedure/getByyIdDb?client_id=0990004196001 404 159 - 0.305 ms[39m
+[35m[39m
+[ [36m2024-04-04 02:03:52:352[39m ]  [35mGET /procedure/getByIdDb?client_id=0990004196001 200 26231 - 295.165 ms[39m
+[35m[39m
+[ [36m2024-04-11 00:24:12:2412[39m ]  [35mGET / 404 139 - 7.429 ms[39m
+[35m[39m
+[ [36m2024-04-11 00:24:45:2445[39m ]  [35mGET /api/articles 404 151 - 35.287 ms[39m
+[35m[39m
+[ [36m2024-04-11 00:24:55:2455[39m ]  [35mGET /api/users 404 148 - 1.437 ms[39m
+[35m[39m
+[ [36m2024-04-11 00:32:42:3242[39m ]  [35mGET /api/user 404 147 - 0.762 ms[39m
+[35m[39m
+[ [36m2024-04-11 00:32:49:3249[39m ]  [35mGET /api/user/register 404 156 - 2.975 ms[39m
+[35m[39m
+[ [36m2024-04-11 00:38:57:3857[39m ]  [35mPOST /api/user/register 404 157 - 1.337 ms[39m
+[35m[39m
+[ [36m2024-04-11 00:39:06:396[39m ]  [35mPOST /user/register 200 371 - 2974.200 ms[39m
+[35m[39m
+[ [36m2024-04-13 20:44:42:4442[39m ]  [35mGET /procedure/countByYear?year=2024 200 37 - 9.900 ms[39m
+[35m[39m
+[ [36m2024-04-13 20:46:16:4616[39m ]  [35mGET /procedure/countByYear?year=2024 200 37 - 8.750 ms[39m
+[35m[39m
+[ [36m2024-04-13 20:47:35:4735[39m ]  [35mGET /procedure/countByYear?year=2024 200 37 - 6.438 ms[39m
+[35m[39m
+[ [36m2024-04-13 20:48:39:4839[39m ]  [35mGET /procedure/countByYear?year=2024 200 37 - 12.361 ms[39m
+[35m[39m
+[ [36m2024-04-13 20:49:15:4915[39m ]  [35mGET /procedure/countByYear?year=2024 200 37 - 8.888 ms[39m
+[35m[39m
+[ [36m2024-04-13 21:01:01:11[39m ]  [35mGET /procedure/countByYear?year=2024 200 37 - 8.023 ms[39m
+[35m[39m
+[ [36m2024-04-13 21:01:33:133[39m ]  [35mGET /procedure/countByYear?year=2024 200 37 - 2717.097 ms[39m
+[35m[39m
+[ [36m2024-04-13 21:02:24:224[39m ]  [35mGET /procedure/countByYear?year=2024 200 194 - 1937.248 ms[39m
+[35m[39m
+[ [36m2024-04-13 21:03:37:337[39m ]  [35mGET /procedure/countByYear?year=2024 200 194 - 1933.535 ms[39m
+[35m[39m
+[ [36m2024-04-13 21:04:16:416[39m ]  [35mGET /procedure/countByYear?year=2024 200 37 - 1947.345 ms[39m
+[35m[39m
+[ [36m2024-04-13 21:05:35:535[39m ]  [35mGET /procedure/countByYear?year=2024 200 194 - 1954.079 ms[39m
+[35m[39m
+[ [36m2024-04-13 21:05:51:551[39m ]  [35mGET /procedure/countByYear?year=2024 200 183 - 1940.842 ms[39m
+[35m[39m
+[ [36m2024-04-13 21:06:58:658[39m ]  [35mGET /procedure/countByYear?year=2024 200 195 - 1954.079 ms[39m
+[35m[39m
+[ [36m2024-04-13 23:41:20:4120[39m ]  [35mGET /procedure/countByYear?year=2024 200 195 - 2048.755 ms[39m
+[35m[39m
+[ [36m2024-04-14 00:01:57:157[39m ]  [35mGET /procedure/getStatsCard 200 37 - 7.342 ms[39m
+[35m[39m
+[ [36m2024-04-14 00:02:00:20[39m ]  [35mGET /procedure/getStatsCard 200 37 - 4.450 ms[39m
+[35m[39m
+[ [36m2024-04-14 00:02:39:239[39m ]  [35mGET /procedure/getStatsCard 200 37 - 6.365 ms[39m
+[35m[39m
+[ [36m2024-04-14 00:03:20:320[39m ]  [35mGET /procedure/getStatsCard 200 37 - 8.748 ms[39m
+[35m[39m
+[ [36m2024-04-14 00:03:38:338[39m ]  [35mGET /procedure/getStatsCard 200 37 - 2043.031 ms[39m
+[35m[39m
+[ [36m2024-04-14 00:04:50:450[39m ]  [35mGET /procedure/getStatsCard 200 94 - 1974.094 ms[39m
+[35m[39m
+[ [36m2024-04-14 00:05:08:58[39m ]  [35mGET /procedure/getStatsCard 200 94 - 877.489 ms[39m
+[35m[39m
+[ [36m2024-04-14 00:15:23:1523[39m ]  [35mGET /procedure/getStatsCard 200 37 - 2281.577 ms[39m
+[35m[39m
+[ [36m2024-04-14 00:15:47:1547[39m ]  [35mGET /procedure/getStatsCard 200 96 - 2268.747 ms[39m
+[35m[39m
+[ [36m2024-04-14 00:33:56:3356[39m ]  [35mGET /procedure/getStatsRefrendum 200 26 - 1991.944 ms[39m
+[35m[39m
+[ [36m2024-04-14 00:35:01:351[39m ]  [35mGET /procedure/getStatsRefrendum 200 17250 - 1973.602 ms[39m
+[35m[39m
+[ [36m2024-04-14 00:43:31:4331[39m ]  [35mGET /procedure/getStatsRefrendum 200 37 - 1950.491 ms[39m
+[35m[39m
+[ [36m2024-04-14 23:43:46:4346[39m ]  [35mGET /procedure/getStatsGraphData?initial_date=2024-01-01&final_date=2024-12-31 200 37 - 2099.523 ms[39m
+[35m[39m
+[ [36m2024-04-14 23:44:45:4445[39m ]  [35mGET /procedure/getStatsGraphData?initial_date=2024-01-01&final_date=2024-12-31 200 837 - 2030.053 ms[39m
+[35m[39m
+[ [36m2024-04-14 23:47:59:4759[39m ]  [35mGET /procedure/getStatsGraphData?initial_date=2024-01-01&final_date=2024-03-31 200 636 - 915.832 ms[39m
+[35m[39m
+[ [36m2024-04-14 23:58:59:5859[39m ]  [35mGET /procedure/getStatsGraphData?initial_date=2024-01-01&final_date=2024-03-31 200 625 - 2045.934 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:27:11:2711[39m ]  [35mOPTIONS /user/login 204 0 - 1.666 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:27:13:2713[39m ]  [35mPOST /user/login 200 412 - 1915.968 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:27:13:2713[39m ]  [35mGET /userEnterprise/getEnterprisesByUser/10 200 160 - 277.930 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:27:43:2743[39m ]  [35mGET /procedure/customs?external_id=0990018707001 200 37 - 825.523 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:27:43:2743[39m ]  [35mGET /procedure/getByIdDb?client_id=0990018707001 200 25116 - 900.335 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:35:58:3558[39m ]  [35mGET /procedure/customs?external_id=0990018707001 304  - 787.137 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:35:58:3558[39m ]  [35mGET /procedure/getByIdDb?client_id=0990018707001 304  - 856.518 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:36:02:362[39m ]  [35mGET /procedure/customs?external_id=0990018707001 304  - 100.787 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:36:02:362[39m ]  [35mGET /procedure/getByIdDb?client_id=0990018707001 304  - 184.264 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:38:37:3837[39m ]  [35mGET /procedure/customs?external_id=0990018707001 304  - 848.313 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:38:37:3837[39m ]  [35mGET /procedure/getByIdDb?client_id=0990018707001 304  - 935.701 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:41:19:4119[39m ]  [35mGET /procedure/countByYear?year=2025&external_id=0990018707001 200 488 - 839.058 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:41:19:4119[39m ]  [35mGET /procedure/getStatsRefrendum?external_id=0990018707001 200 73 - 970.962 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:41:20:4120[39m ]  [35mGET /procedure/getStatsCard?external_id=0990018707001 200 94 - 1056.320 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:45:44:4544[39m ]  [35mGET /procedure/countByYear?year=2025&external_id=0990018707001 304  - 802.302 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:45:45:4545[39m ]  [35mGET /procedure/getStatsRefrendum?external_id=0990018707001 304  - 984.596 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:45:45:4545[39m ]  [35mGET /procedure/getStatsCard?external_id=0990018707001 304  - 1087.003 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:45:47:4547[39m ]  [35mGET /procedure/countByYear?year=2025&external_id=0990018707001 304  - 97.834 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:45:47:4547[39m ]  [35mGET /procedure/getStatsRefrendum?external_id=0990018707001 304  - 273.084 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:45:47:4547[39m ]  [35mGET /procedure/getStatsCard?external_id=0990018707001 304  - 371.987 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:46:02:462[39m ]  [35mGET /procedure/countByYear?year=2025&external_id=0990018707001 304  - 917.800 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:46:03:463[39m ]  [35mGET /procedure/getStatsRefrendum?external_id=0990018707001 304  - 1098.853 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:46:03:463[39m ]  [35mGET /procedure/getStatsCard?external_id=0990018707001 304  - 1208.748 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:46:52:4652[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=arrivalPending 200 15003 - 775.630 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:46:53:4653[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=arrivalPending 304  - 95.842 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:46:53:4653[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=arrivalPending 304  - 97.278 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:46:53:4653[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=arrivalPending 304  - 100.356 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:49:31:4931[39m ]  [35mGET /procedure/countByYear?year=2025&external_id=0990018707001 304  - 793.848 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:49:31:4931[39m ]  [35mGET /procedure/getStatsRefrendum?external_id=0990018707001 304  - 1019.448 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:49:31:4931[39m ]  [35mGET /procedure/getStatsCard?external_id=0990018707001 304  - 1070.041 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:49:34:4934[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=arrivalPending 304  - 101.301 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:52:31:5231[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=approvalDav 200 26 - 778.535 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:55:32:5532[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=forPaying 200 9561 - 852.197 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:57:15:5715[39m ]  [35mGET /procedure/countByYear?year=2025&external_id=0990018707001 304  - 795.499 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:57:16:5716[39m ]  [35mGET /procedure/getStatsRefrendum?external_id=0990018707001 304  - 979.464 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:57:16:5716[39m ]  [35mGET /procedure/getStatsCard?external_id=0990018707001 304  - 1074.595 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:57:33:5733[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=arrivalPending 304  - 777.674 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:58:13:5813[39m ]  [35mGET /procedure/countByYear?year=2025&external_id=0990018707001 304  - 782.732 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:58:13:5813[39m ]  [35mGET /procedure/getStatsRefrendum?external_id=0990018707001 304  - 1008.015 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:58:13:5813[39m ]  [35mGET /procedure/getStatsCard?external_id=0990018707001 304  - 1063.986 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:58:17:5817[39m ]  [35mGET /procedure/countByYear?year=2025&external_id=0990018707001 304  - 103.222 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:58:17:5817[39m ]  [35mGET /procedure/getStatsRefrendum?external_id=0990018707001 304  - 279.170 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:58:17:5817[39m ]  [35mGET /procedure/getStatsCard?external_id=0990018707001 304  - 401.392 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:58:23:5823[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=arrivalPending 304  - 110.812 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:58:47:5847[39m ]  [35mGET /procedure/countByYear?year=2025&external_id=0990018707001 304  - 815.817 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:58:47:5847[39m ]  [35mGET /procedure/getStatsRefrendum?external_id=0990018707001 304  - 995.833 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:58:47:5847[39m ]  [35mGET /procedure/getStatsCard?external_id=0990018707001 304  - 1102.737 ms[39m
+[35m[39m
+[ [36m2025-08-20 08:58:49:5849[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=arrivalPending 304  - 100.898 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:03:07:37[39m ]  [35mGET /procedure/countByYear?year=2025&external_id=0990018707001 304  - 883.833 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:03:08:38[39m ]  [35mGET /procedure/getStatsRefrendum?external_id=0990018707001 304  - 1225.814 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:03:08:38[39m ]  [35mGET /procedure/getStatsCard?external_id=0990018707001 304  - 1232.810 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:03:10:310[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=arrivalPending 304  - 96.783 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:03:23:323[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=approvalDav 304  - 920.081 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:03:24:324[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=forPaying 304  - 107.868 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:03:26:326[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=approvalDav 304  - 93.757 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:03:27:327[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=arrivalPending 304  - 110.975 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:03:28:328[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=authorized_out 200 26 - 121.826 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:03:29:329[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=forPaying 304  - 105.604 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:03:29:329[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=approvalDav 304  - 105.627 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:03:30:330[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=arrivalPending 304  - 104.429 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:21:19:2119[39m ]  [35mGET /procedure/countByYear?year=2025&external_id=0990018707001 304  - 812.410 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:21:19:2119[39m ]  [35mGET /procedure/getStatsRefrendum?external_id=0990018707001 304  - 1059.279 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:21:19:2119[39m ]  [35mGET /procedure/getStatsCard?external_id=0990018707001 304  - 1100.436 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:21:23:2123[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=arrivalPending 304  - 96.387 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:21:33:2133[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=approvalDav 304  - 95.886 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:21:34:2134[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=forPaying 304  - 96.811 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:21:34:2134[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=authorized_out 304  - 94.457 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:21:35:2135[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=forPaying 304  - 98.186 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:21:36:2136[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=approvalDav 304  - 93.313 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:21:36:2136[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=arrivalPending 304  - 100.480 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:21:37:2137[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=approvalDav 304  - 97.270 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:21:37:2137[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=forPaying 304  - 95.894 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:21:38:2138[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=authorized_out 304  - 99.538 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:21:59:2159[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=arrivalPending 304  - 846.591 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:22:32:2232[39m ]  [35mGET /procedure/countByYear?year=2025&external_id=0990018707001 304  - 795.285 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:22:32:2232[39m ]  [35mGET /procedure/getStatsRefrendum?external_id=0990018707001 304  - 968.298 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:22:32:2232[39m ]  [35mGET /procedure/getStatsCard?external_id=0990018707001 304  - 1073.340 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:22:33:2233[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=arrivalPending 304  - 98.002 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:22:59:2259[39m ]  [35mGET /procedure/countByYear?year=2025&external_id=0990018707001 304  - 772.253 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:22:59:2259[39m ]  [35mGET /procedure/getStatsRefrendum?external_id=0990018707001 304  - 977.589 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:22:59:2259[39m ]  [35mGET /procedure/getStatsCard?external_id=0990018707001 304  - 1062.430 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:22:59:2259[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=arrivalPending 304  - 95.951 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:23:15:2315[39m ]  [35mGET /procedure/countByYear?year=2025&external_id=0990018707001 304  - 786.782 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:23:15:2315[39m ]  [35mGET /procedure/getStatsRefrendum?external_id=0990018707001 304  - 973.330 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:23:15:2315[39m ]  [35mGET /procedure/getStatsCard?external_id=0990018707001 304  - 1069.904 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:23:16:2316[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=arrivalPending 304  - 95.240 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:23:37:2337[39m ]  [35mGET /procedure/countByYear?year=2025&external_id=0990018707001 304  - 862.397 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:23:37:2337[39m ]  [35mGET /procedure/getStatsRefrendum?external_id=0990018707001 304  - 1042.841 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:23:37:2337[39m ]  [35mGET /procedure/getStatsCard?external_id=0990018707001 304  - 1144.239 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:23:39:2339[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=arrivalPending 304  - 98.378 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:26:45:2645[39m ]  [35mGET /procedure/countByYear?year=2025&external_id=0990018707001 304  - 784.288 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:26:45:2645[39m ]  [35mGET /procedure/getStatsRefrendum?external_id=0990018707001 304  - 1031.197 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:26:45:2645[39m ]  [35mGET /procedure/getStatsCard?external_id=0990018707001 304  - 1068.748 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:26:46:2646[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=arrivalPending 304  - 105.565 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:26:55:2655[39m ]  [35mGET /procedure/countByYear?year=2025&external_id=0990018707001 304  - 100.411 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:26:56:2656[39m ]  [35mGET /procedure/getStatsRefrendum?external_id=0990018707001 304  - 364.023 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:26:56:2656[39m ]  [35mGET /procedure/getStatsCard?external_id=0990018707001 304  - 413.121 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:26:59:2659[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=arrivalPending 304  - 101.953 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:27:56:2756[39m ]  [35mGET /procedure/countByYear?year=2025&external_id=0990018707001 304  - 913.278 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:27:56:2756[39m ]  [35mGET /procedure/getStatsRefrendum?external_id=0990018707001 304  - 1157.230 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:27:56:2756[39m ]  [35mGET /procedure/getStatsCard?external_id=0990018707001 304  - 1195.293 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:27:57:2757[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=arrivalPending 304  - 97.127 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:28:29:2829[39m ]  [35mGET /procedure/countByYear?year=2025&external_id=0990018707001 304  - 841.114 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:28:29:2829[39m ]  [35mGET /procedure/getStatsRefrendum?external_id=0990018707001 304  - 1042.130 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:28:29:2829[39m ]  [35mGET /procedure/getStatsCard?external_id=0990018707001 304  - 1145.563 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:28:32:2832[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=arrivalPending 304  - 98.495 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:28:52:2852[39m ]  [35mGET /procedure/countByYear?year=2025&external_id=0990018707001 304  - 780.928 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:28:52:2852[39m ]  [35mGET /procedure/getStatsRefrendum?external_id=0990018707001 304  - 1024.539 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:28:52:2852[39m ]  [35mGET /procedure/getStatsCard?external_id=0990018707001 304  - 1054.437 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:48:27:4827[39m ]  [35mGET /procedure/countByYear?year=2025&external_id=0990018707001 304  - 785.093 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:48:27:4827[39m ]  [35mGET /procedure/getStatsRefrendum?external_id=0990018707001 304  - 978.347 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:48:27:4827[39m ]  [35mGET /procedure/getStatsCard?external_id=0990018707001 304  - 1059.715 ms[39m
+[35m[39m
+[ [36m2025-08-20 09:49:18:4918[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=arrivalPending 304  - 781.167 ms[39m
+[35m[39m
+[ [36m2025-08-20 10:01:25:125[39m ]  [35mGET /procedure/countByYear?year=2025&external_id=0990018707001 304  - 788.021 ms[39m
+[35m[39m
+[ [36m2025-08-20 10:01:25:125[39m ]  [35mGET /procedure/getStatsRefrendum?external_id=0990018707001 304  - 961.485 ms[39m
+[35m[39m
+[ [36m2025-08-20 10:01:25:125[39m ]  [35mGET /procedure/getStatsCard?external_id=0990018707001 200 94 - 1159.784 ms[39m
+[35m[39m
+[ [36m2025-08-20 10:01:27:127[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=arrivalPending 304  - 115.168 ms[39m
+[35m[39m
+[ [36m2025-08-20 10:01:32:132[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=arrivalPending 304  - 104.388 ms[39m
+[35m[39m
+[ [36m2025-08-20 10:01:32:132[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=approvalDav 304  - 102.829 ms[39m
+[35m[39m
+[ [36m2025-08-20 10:01:35:135[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=forPaying 200 7560 - 101.418 ms[39m
+[35m[39m
+[ [36m2025-08-20 10:03:55:355[39m ]  [35mGET /procedure/getStatsGraphData?initial_date=2025-07-21&final_date=2025-08-20&external_id=0990018707001 200 599 - 1005.650 ms[39m
+[35m[39m
+[ [36m2025-08-20 10:26:03:263[39m ]  [35mGET /procedure/getTransportOptions 404 168 - 6.611 ms[39m
+[35m[39m
+[ [36m2025-08-20 10:26:03:263[39m ]  [35mGET /procedure/getCustomsOptions 404 166 - 8.459 ms[39m
+[35m[39m
+[ [36m2025-08-20 10:26:03:263[39m ]  [35mGET /procedure/getProviderOptions 404 167 - 10.306 ms[39m
+[35m[39m
+[ [36m2025-08-20 10:43:48:4348[39m ]  [35mGET /procedure/getTransportOptions 404 168 - 1.071 ms[39m
+[35m[39m
+[ [36m2025-08-20 10:43:48:4348[39m ]  [35mGET /procedure/getCustomsOptions 404 166 - 0.379 ms[39m
+[35m[39m
+[ [36m2025-08-20 10:43:48:4348[39m ]  [35mGET /procedure/getProviderOptions 404 167 - 0.355 ms[39m
+[35m[39m
+[ [36m2025-08-20 11:36:05:365[39m ]  [35mGET /procedure/getTransportOptions 404 168 - 0.433 ms[39m
+[35m[39m
+[ [36m2025-08-20 11:36:05:365[39m ]  [35mGET /procedure/getCustomsOptions 404 166 - 1.056 ms[39m
+[35m[39m
+[ [36m2025-08-20 11:36:05:365[39m ]  [35mGET /procedure/getProviderOptions 404 167 - 2.786 ms[39m
+[35m[39m
+[ [36m2025-08-20 11:38:07:387[39m ]  [35mGET /procedure/getTransportOptions 404 168 - 0.730 ms[39m
+[35m[39m
+[ [36m2025-08-20 11:38:07:387[39m ]  [35mGET /procedure/getCustomsOptions 404 166 - 1.617 ms[39m
+[35m[39m
+[ [36m2025-08-20 11:38:07:387[39m ]  [35mGET /procedure/getProviderOptions 404 167 - 2.902 ms[39m
+[35m[39m
+[ [36m2025-08-20 11:38:27:3827[39m ]  [35mGET /procedure/getTransportOptions 404 168 - 0.633 ms[39m
+[35m[39m
+[ [36m2025-08-20 11:38:27:3827[39m ]  [35mGET /procedure/getCustomsOptions 404 166 - 2.014 ms[39m
+[35m[39m
+[ [36m2025-08-20 11:38:27:3827[39m ]  [35mGET /procedure/getProviderOptions 404 167 - 2.240 ms[39m
+[35m[39m
+[ [36m2025-08-20 11:39:03:393[39m ]  [35mGET /procedure/getTransportOptions 404 168 - 0.353 ms[39m
+[35m[39m
+[ [36m2025-08-20 11:39:03:393[39m ]  [35mGET /procedure/getCustomsOptions 404 166 - 0.955 ms[39m
+[35m[39m
+[ [36m2025-08-20 11:39:03:393[39m ]  [35mGET /procedure/getProviderOptions 404 167 - 1.851 ms[39m
+[35m[39m
+[ [36m2025-08-20 14:02:09:29[39m ]  [35mGET /procedure/getTransportOptions 404 168 - 0.607 ms[39m
+[35m[39m
+[ [36m2025-08-20 14:02:09:29[39m ]  [35mGET /procedure/getCustomsOptions 404 166 - 0.716 ms[39m
+[35m[39m
+[ [36m2025-08-20 14:02:09:29[39m ]  [35mGET /procedure/getProviderOptions 404 167 - 2.028 ms[39m
+[35m[39m
+[ [36m2025-08-20 14:03:01:31[39m ]  [35mGET /procedure/getTransportOptions 404 168 - 0.693 ms[39m
+[35m[39m
+[ [36m2025-08-20 14:03:01:31[39m ]  [35mGET /procedure/getCustomsOptions 404 166 - 0.793 ms[39m
+[35m[39m
+[ [36m2025-08-20 14:03:01:31[39m ]  [35mGET /procedure/getProviderOptions 404 167 - 0.386 ms[39m
+[35m[39m
+[ [36m2025-08-20 14:06:45:645[39m ]  [35mGET /procedure/getTransportOptions 404 168 - 0.736 ms[39m
+[35m[39m
+[ [36m2025-08-20 14:06:45:645[39m ]  [35mGET /procedure/getCustomsOptions 404 166 - 1.818 ms[39m
+[35m[39m
+[ [36m2025-08-20 14:06:45:645[39m ]  [35mGET /procedure/getProviderOptions 404 167 - 2.801 ms[39m
+[35m[39m
+[ [36m2025-08-20 14:08:23:823[39m ]  [35mGET /procedure/getTransportOptions 404 168 - 0.433 ms[39m
+[35m[39m
+[ [36m2025-08-20 14:08:23:823[39m ]  [35mGET /procedure/getCustomsOptions 404 166 - 0.647 ms[39m
+[35m[39m
+[ [36m2025-08-20 14:08:23:823[39m ]  [35mGET /procedure/getProviderOptions 404 167 - 3.254 ms[39m
+[35m[39m
+[ [36m2025-08-20 14:09:26:926[39m ]  [35mGET /procedure/getTransportOptions 404 168 - 2.907 ms[39m
+[35m[39m
+[ [36m2025-08-20 14:09:26:926[39m ]  [35mGET /procedure/getCustomsOptions 404 166 - 0.468 ms[39m
+[35m[39m
+[ [36m2025-08-20 14:09:26:926[39m ]  [35mGET /procedure/getProviderOptions 404 167 - 1.207 ms[39m
+[35m[39m
+[ [36m2025-08-20 14:24:34:2434[39m ]  [35mGET /procedure/getTransportOptions 404 168 - 0.497 ms[39m
+[35m[39m
+[ [36m2025-08-20 14:24:34:2434[39m ]  [35mGET /procedure/getCustomsOptions 404 166 - 0.932 ms[39m
+[35m[39m
+[ [36m2025-08-20 14:24:34:2434[39m ]  [35mGET /procedure/getProviderOptions 404 167 - 1.979 ms[39m
+[35m[39m
+[ [36m2025-08-20 14:24:51:2451[39m ]  [35mGET /procedure/getStatsGraphData?initial_date=2025-08-20&final_date=2025-08-23&external_id=0990018707001 200 26 - 953.057 ms[39m
+[35m[39m
+[ [36m2025-08-20 14:25:06:256[39m ]  [35mGET /procedure/getStatsGraphData?initial_date=2025-05-05&final_date=2025-08-01&external_id=0990018707001 200 1171 - 1039.019 ms[39m
+[35m[39m
+[ [36m2025-08-20 14:41:52:4152[39m ]  [35mGET /procedure/getTransportOptions 404 168 - 0.558 ms[39m
+[35m[39m
+[ [36m2025-08-20 14:41:52:4152[39m ]  [35mGET /procedure/getCustomsOptions 404 166 - 0.616 ms[39m
+[35m[39m
+[ [36m2025-08-20 14:41:52:4152[39m ]  [35mGET /procedure/getProviderOptions 404 167 - 1.396 ms[39m
+[35m[39m
+[ [36m2025-08-20 14:41:57:4157[39m ]  [35mGET /procedure/getTransportOptions 404 168 - 0.396 ms[39m
+[35m[39m
+[ [36m2025-08-20 14:41:57:4157[39m ]  [35mGET /procedure/getCustomsOptions 404 166 - 1.761 ms[39m
+[35m[39m
+[ [36m2025-08-20 14:41:57:4157[39m ]  [35mGET /procedure/getProviderOptions 404 167 - 0.357 ms[39m
+[35m[39m
+[ [36m2025-08-20 14:42:07:427[39m ]  [35mGET /procedure/getTransportOptions 404 168 - 0.408 ms[39m
+[35m[39m
+[ [36m2025-08-20 14:42:07:427[39m ]  [35mGET /procedure/getCustomsOptions 404 166 - 0.622 ms[39m
+[35m[39m
+[ [36m2025-08-20 14:42:07:427[39m ]  [35mGET /procedure/getProviderOptions 404 167 - 1.622 ms[39m
+[35m[39m
+[ [36m2025-08-20 14:42:31:4231[39m ]  [35mGET /procedure/getStatsGraphData?initial_date=2025-05-05&final_date=2025-08-08&external_id=0990018707001 200 1173 - 1040.043 ms[39m
+[35m[39m
+[ [36m2025-08-20 16:49:15:4915[39m ]  [35mGET /procedure/customs?external_id=0990018707001 304  - 847.480 ms[39m
+[35m[39m
+[ [36m2025-08-20 16:49:16:4916[39m ]  [35mGET /procedure/getByIdDb?client_id=0990018707001 200 25318 - 923.804 ms[39m
+[35m[39m
+[ [36m2025-08-20 16:51:14:5114[39m ]  [35mGET /procedure/countByYear?year=2025&external_id=0990018707001 304  - 808.379 ms[39m
+[35m[39m
+[ [36m2025-08-20 16:51:14:5114[39m ]  [35mGET /procedure/getStatsRefrendum?external_id=0990018707001 304  - 957.294 ms[39m
+[35m[39m
+[ [36m2025-08-20 16:51:14:5114[39m ]  [35mGET /procedure/getStatsCard?external_id=0990018707001 200 94 - 1123.967 ms[39m
+[35m[39m
+[ [36m2025-08-20 16:51:18:5118[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=arrivalPending 200 15003 - 104.799 ms[39m
+[35m[39m
+[ [36m2025-08-20 16:51:24:5124[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=forPaying 200 1808 - 101.487 ms[39m
+[35m[39m
+[ [36m2025-08-20 16:51:26:5126[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=authorized_out 200 7980 - 106.814 ms[39m
+[35m[39m
+[ [36m2025-08-20 16:51:33:5133[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=arrivalPending 304  - 109.016 ms[39m
+[35m[39m
+[ [36m2025-08-20 16:51:35:5135[39m ]  [35mGET /procedure/getTransportOptions 404 168 - 0.497 ms[39m
+[35m[39m
+[ [36m2025-08-20 16:51:35:5135[39m ]  [35mGET /procedure/getCustomsOptions 404 166 - 1.088 ms[39m
+[35m[39m
+[ [36m2025-08-20 16:51:35:5135[39m ]  [35mGET /procedure/getProviderOptions 404 167 - 2.457 ms[39m
+[35m[39m
+[ [36m2025-08-20 16:59:45:5945[39m ]  [35mGET /procedure/getStatsGraphData?initial_date=2025-06-03&final_date=2025-08-20&external_id=0990018707001 200 886 - 1073.477 ms[39m
+[35m[39m
+[ [36m2025-08-20 16:59:49:5949[39m ]  [35mGET /procedure/getByIdDb?client_id=0990018707001 200 25318 - 186.621 ms[39m
+[35m[39m
+[ [36m2025-08-20 16:59:49:5949[39m ]  [35mGET /procedure/customs?external_id=0990018707001 304  - 296.005 ms[39m
+[35m[39m
+[ [36m2025-08-20 17:00:05:05[39m ]  [35mGET /procedure/countByYear?year=2025&external_id=0990018707001 304  - 804.030 ms[39m
+[35m[39m
+[ [36m2025-08-20 17:00:05:05[39m ]  [35mGET /procedure/getStatsRefrendum?external_id=0990018707001 304  - 1043.225 ms[39m
+[35m[39m
+[ [36m2025-08-20 17:00:05:05[39m ]  [35mGET /procedure/getStatsCard?external_id=0990018707001 304  - 1076.759 ms[39m
+[35m[39m
+[ [36m2025-08-20 17:00:09:09[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=arrivalPending 200 15003 - 98.976 ms[39m
+[35m[39m
+[ [36m2025-08-20 17:00:13:013[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=forPaying 304  - 91.010 ms[39m
+[35m[39m
+[ [36m2025-08-20 17:00:14:014[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=authorized_out 304  - 92.517 ms[39m
+[35m[39m
+[ [36m2025-08-20 17:00:16:016[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=arrivalPending 304  - 96.740 ms[39m
+[35m[39m
+[ [36m2025-08-20 17:01:20:120[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=approvalDav 304  - 783.139 ms[39m
+[35m[39m
+[ [36m2025-08-20 17:01:21:121[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=forPaying 304  - 92.468 ms[39m
+[35m[39m
+[ [36m2025-08-20 17:01:23:123[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=authorized_out 304  - 94.286 ms[39m
+[35m[39m
+[ [36m2025-08-20 17:01:29:129[39m ]  [35mGET /procedure/getByCategory?external_id=0990018707001&category=arrivalPending 304  - 98.833 ms[39m
+[35m[39m
+[ [36m2025-08-20 18:56:15:5615[39m ]  [35mGET /procedure/customs?external_id=0990018707001 304  - 819.548 ms[39m
+[35m[39m
+[ [36m2025-08-20 18:56:15:5615[39m ]  [35mGET /procedure/getByIdDb?client_id=0990018707001 304  - 903.781 ms[39m
+[35m[39m
+[ [36m2025-08-20 18:56:33:5633[39m ]  [35mGET /procedure/getTransportOptions 404 168 - 0.737 ms[39m
+[35m[39m
+[ [36m2025-08-20 18:56:33:5633[39m ]  [35mGET /procedure/getCustomsOptions 404 166 - 1.171 ms[39m
+[35m[39m
+[ [36m2025-08-20 18:56:33:5633[39m ]  [35mGET /procedure/getProviderOptions 404 167 - 2.654 ms[39m
+[35m[39m
+[ [36m2025-08-20 18:56:41:5641[39m ]  [35mGET /procedure/getStatsGraphData?initial_date=2025-06-02&final_date=2025-08-13&external_id=0990018707001 200 886 - 1037.666 ms[39m
+[35m[39m
+[ [36m2025-08-21 10:43:18:4318[39m ]  [35mGET /procedure/getTransportOptions 404 168 - 8.146 ms[39m
+[35m[39m
+[ [36m2025-08-21 10:43:18:4318[39m ]  [35mGET /procedure/getCustomsOptions 404 166 - 0.731 ms[39m
+[35m[39m
+[ [36m2025-08-21 10:43:18:4318[39m ]  [35mGET /procedure/getProviderOptions 404 167 - 4.272 ms[39m
+[35m[39m
+[ [36m2025-08-21 10:54:48:5448[39m ]  [35mGET /procedure/getStatsGraphData?initial_date=2025-05-06&final_date=2025-08-06&external_id=0990018707001 200 37 - 11104.751 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:02:33:233[39m ]  [35mOPTIONS /user/login 204 0 - 1.015 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:02:34:234[39m ]  [35mPOST /user/login 200 370 - 947.259 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:02:35:235[39m ]  [35mGET /userEnterprise/getEnterprisesByUser/7 200 153 - 308.340 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:02:38:238[39m ]  [35mGET /procedure/getByIdDb?client_id=1790040968001 200 32419 - 211.339 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:02:38:238[39m ]  [35mGET /procedure/customs?external_id=1790040968001 200 37 - 318.651 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:02:41:241[39m ]  [35mGET /procedure/getProviderOptions 404 167 - 1.370 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:02:41:241[39m ]  [35mGET /procedure/getTransportOptions 404 168 - 3.363 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:02:41:241[39m ]  [35mGET /procedure/getCustomsOptions 404 166 - 6.295 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:02:53:253[39m ]  [35mGET /procedure/getStatsGraphData?initial_date=2025-04-01&final_date=2025-05-30&external_id=1790040968001 200 599 - 1011.142 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:04:00:40[39m ]  [35mGET /procedure/getTransportOptions 404 168 - 0.434 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:04:00:40[39m ]  [35mGET /procedure/getCustomsOptions 404 166 - 0.377 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:04:00:40[39m ]  [35mGET /procedure/getProviderOptions 404 167 - 0.675 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:04:10:410[39m ]  [35mGET /procedure/getStatsGraphData?initial_date=2025-04-01&final_date=2025-05-31&external_id=1790040968001 200 599 - 1030.979 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:05:47:547[39m ]  [35mGET /procedure/getStatsGraphData?initial_date=2025-05-01&final_date=2025-05-31&external_id=1790040968001 200 312 - 903.765 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:05:59:559[39m ]  [35mGET /procedure/getStatsGraphData?initial_date=2025-05-01&final_date=2025-05-31&external_id=1790040968001 304  - 921.524 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:06:28:628[39m ]  [35mGET /procedure/getStatsGraphData?initial_date=2025-04-01&final_date=2025-05-31&external_id=1790040968001 304  - 1009.507 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:06:48:648[39m ]  [35mGET /procedure/getStatsGraphData?initial_date=2025-04-01&final_date=2025-04-30&external_id=1790040968001 200 312 - 947.624 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:07:02:72[39m ]  [35mGET /procedure/getStatsGraphData?initial_date=2025-05-01&final_date=2025-06-01&external_id=1790040968001 200 312 - 921.835 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:07:11:711[39m ]  [35mGET /procedure/getStatsGraphData?initial_date=2025-05-01&final_date=2025-06-02&external_id=1790040968001 200 597 - 209.605 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:07:27:727[39m ]  [35mGET /procedure/getStatsGraphData?initial_date=2025-06-01&final_date=2025-06-30&external_id=1790040968001 200 312 - 877.143 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:07:50:750[39m ]  [35mGET /procedure/getStatsGraphData?initial_date=2025-05-01&final_date=2025-06-05&external_id=1790040968001 200 597 - 936.755 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:08:01:81[39m ]  [35mGET /procedure/getStatsGraphData?initial_date=2025-06-01&final_date=2025-06-05&external_id=1790040968001 200 310 - 896.656 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:08:13:813[39m ]  [35mGET /procedure/getStatsGraphData?initial_date=2025-05-01&final_date=2025-06-05&external_id=1790040968001 304  - 911.828 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:09:37:937[39m ]  [35mGET /procedure/getTransportOptions 404 168 - 0.415 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:09:37:937[39m ]  [35mGET /procedure/getCustomsOptions 404 166 - 0.799 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:09:37:937[39m ]  [35mGET /procedure/getProviderOptions 404 167 - 1.752 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:10:11:1011[39m ]  [35mGET /procedure/getStatsGraphData?initial_date=2025-05-01&final_date=2025-05-31&external_id=1790040968001 304  - 917.559 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:10:36:1036[39m ]  [35mGET /procedure/getStatsGraphData?initial_date=2025-05-01&final_date=2025-05-31&external_id=1790040968001 304  - 914.080 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:10:38:1038[39m ]  [35mGET /procedure/getStatsGraphData?initial_date=2025-05-01&final_date=2025-05-31&external_id=1790040968001 304  - 219.079 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:10:40:1040[39m ]  [35mGET /procedure/getStatsGraphData?initial_date=2025-05-01&final_date=2025-05-31&external_id=1790040968001 304  - 214.162 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:10:41:1041[39m ]  [35mGET /procedure/getStatsGraphData?initial_date=2025-05-01&final_date=2025-05-31&external_id=1790040968001 304  - 223.349 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:10:42:1042[39m ]  [35mGET /procedure/getStatsGraphData?initial_date=2025-05-01&final_date=2025-05-31&external_id=1790040968001 304  - 217.290 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:10:43:1043[39m ]  [35mGET /procedure/getStatsGraphData?initial_date=2025-05-01&final_date=2025-05-31&external_id=1790040968001 304  - 208.613 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:11:06:116[39m ]  [35mGET /procedure/getStatsGraphData?initial_date=2025-05-01&final_date=2025-06-05&external_id=1790040968001 304  - 1014.158 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:14:49:1449[39m ]  [35mGET /procedure/getTransportOptions 404 168 - 0.417 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:14:49:1449[39m ]  [35mGET /procedure/getCustomsOptions 404 166 - 0.486 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:14:49:1449[39m ]  [35mGET /procedure/getProviderOptions 404 167 - 0.263 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:15:03:153[39m ]  [35mGET /procedure/getStatsGraphData?initial_date=2025-05-01&final_date=2025-05-31&external_id=1790040968001 304  - 920.999 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:15:39:1539[39m ]  [35mGET /procedure/getStatsGraphData?initial_date=2025-04-01&final_date=2025-05-31&external_id=1790040968001 304  - 1036.792 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:16:19:1619[39m ]  [35mGET /procedure/getStatsGraphData?initial_date=2025-04-01&final_date=2025-05-31&external_id=1790040968001 304  - 1010.068 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:17:11:1711[39m ]  [35mGET /procedure/getTransportOptions 404 168 - 0.390 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:17:11:1711[39m ]  [35mGET /procedure/getCustomsOptions 404 166 - 0.352 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:17:11:1711[39m ]  [35mGET /procedure/getProviderOptions 404 167 - 0.499 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:17:57:1757[39m ]  [35mGET /procedure/getStatsGraphData?initial_date=2025-04-01&final_date=2025-05-31&external_id=1790040968001 304  - 1029.366 ms[39m
+[35m[39m
+[ [36m2025-08-21 11:20:20:2020[39m ]  [35mGET /procedure/getStatsGraphData?initial_date=2025-05-01&final_date=2025-06-27&external_id=1790040968001 200 599 - 1007.369 ms[39m
+[35m[39m
